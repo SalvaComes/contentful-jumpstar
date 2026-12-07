@@ -34,7 +34,7 @@ export default function Home(props) {
                 return <>{contentType}</>;
               }
 
-              return "";
+              return <></>;
             })
           : ""}
       </div>
